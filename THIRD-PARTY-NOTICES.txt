@@ -1,0 +1,7 @@
+This project uses FParsec via NuGet.
+
+FParsec is Copyright (c) 2007–2017, Stephan Tolksdorf
+and distributed under the BSD 2-Clause License.
+
+FParsec license information:
+https://www.quanttec.com/fparsec/license.html
